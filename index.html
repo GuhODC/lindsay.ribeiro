@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nutricionista Lindsay Ribeiro | Emagrecimento Consciente em Pouso Alegre</title>
+<meta name="description" content="Lindsay Ribeiro, nutricionista clínica há 15 anos em Pouso Alegre/MG. Emagrecimento consciente, nutrição esportiva e oncológica. Online e presencial. Agende sua consulta.">
+<meta property="og:title" content="Nutricionista Lindsay Ribeiro">
+<meta property="og:description" content="Nutrição clínica com acolhimento. Formando bons hábitos pra vida toda.">
+<meta property="og:image" content="lindsay.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --olive:#414d2e;         /* verde oliva escuro (marca) */
+  --olive-2:#586b3d;
+  --olive-soft:#8a9a6d;
+  --gold:#c2a15a;          /* dourado da logo */
+  --gold-deep:#a8863f;
+  --blush:#e9d7cc;
+  --ink:#3a3c2e;           /* texto */
+  --muted:#7c7a67;
+  --muted-2:#a6a390;
+  --bg:#f5eee2;            /* creme/nude (fundo da logo) */
+  --bg-2:#ffffff;
+  --cream-2:#ece2d2;
+  --line:#e6dcc8;
+  --line-2:#d8ccb2;
+  --wa:#25d366;
+  --radius:16px;
+  --maxw:1160px;
+  --shadow:0 32px 64px -30px rgba(58,60,46,.42);
+  --shadow-soft:0 20px 42px -26px rgba(58,60,46,.32);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.68;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3,.disp{font-family:'Jost',sans-serif;font-weight:500;line-height:1.12;letter-spacing:.005em}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 24px}
+.eyebrow{font-family:'Jost';text-transform:uppercase;letter-spacing:.28em;font-size:12px;font-weight:500;color:var(--gold-deep)}
+.section{padding:100px 0}
+@media(max-width:760px){.section{padding:64px 0}}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:'Jost';font-weight:500;font-size:15px;letter-spacing:.02em;padding:15px 28px;border-radius:999px;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s,border-color .2s,color .2s;white-space:nowrap}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-wa{background:var(--wa);color:#04240f;box-shadow:0 12px 26px -12px rgba(37,211,102,.6)}
+.btn-wa:hover{transform:translateY(-2px);box-shadow:0 18px 34px -12px rgba(37,211,102,.7)}
+.btn-olive{background:linear-gradient(120deg,var(--olive-2),var(--olive));color:#fff;box-shadow:0 14px 30px -14px rgba(65,77,46,.6)}
+.btn-olive:hover{transform:translateY(-2px);box-shadow:0 20px 40px -16px rgba(65,77,46,.7)}
+.btn-ghost{background:#fff;color:var(--ink);border-color:var(--line-2)}
+.btn-ghost:hover{border-color:var(--gold);color:var(--gold-deep);transform:translateY(-2px)}
+.btn-block{width:100%;justify-content:center}
+.btn:active{transform:translateY(0) scale(.985)}
+
+/* Nav */
+header.nav{position:sticky;top:0;z-index:50;background:rgba(245,238,226,.84);backdrop-filter:blur(14px) saturate(140%);-webkit-backdrop-filter:blur(14px) saturate(140%);border-bottom:1px solid var(--line)}
+.nav-in{height:80px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand img{height:56px;width:auto}
+.nav-links{display:flex;align-items:center;gap:32px}
+.nav-links a{font-family:'Jost';font-size:15px;color:var(--muted);font-weight:400;transition:color .15s}
+.nav-links a:hover{color:var(--gold-deep)}
+.nav-cta .btn{padding:11px 22px;font-size:14px}
+.burger{display:none;background:#fff;border:1px solid var(--line-2);border-radius:10px;padding:9px;cursor:pointer}
+.burger svg{width:22px;height:22px;stroke:var(--ink)}
+@media(max-width:920px){.nav-links,.nav-cta .btn-ghost{display:none}.burger{display:inline-flex}}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;padding:66px 0 84px}
+.hero::before{content:"";position:absolute;top:-150px;right:-120px;width:480px;height:480px;border-radius:50%;background:radial-gradient(circle,rgba(138,154,109,.16),transparent 62%);z-index:0}
+.hero::after{content:"";position:absolute;bottom:-170px;left:-120px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(194,161,90,.14),transparent 62%);z-index:0}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.hero h1{font-family:'Jost';font-weight:500;font-size:clamp(38px,5.4vw,64px);margin:18px 0 0}
+.hero h1 em{font-style:normal;color:var(--olive)}
+.hero .sub{margin-top:20px;font-size:clamp(16px,2vw,18.5px);color:var(--muted);max-width:40ch}
+.hero-actions{margin-top:32px;display:flex;flex-wrap:wrap;gap:14px}
+.hero-badge{display:inline-flex;align-items:center;gap:10px;padding:8px 16px;border-radius:999px;background:#fff;border:1px solid var(--line-2);font-size:13px;color:var(--muted);font-weight:500;box-shadow:var(--shadow-soft)}
+.hero-badge .stars{color:var(--gold);letter-spacing:1px}
+.hero-badge b{color:var(--ink)}
+.hero-visual{position:relative}
+.ph{position:relative;border-radius:26px;overflow:hidden;background:linear-gradient(150deg,var(--cream-2),var(--olive-soft));box-shadow:var(--shadow)}
+.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.hero-visual .ph{aspect-ratio:4/4.4;max-width:440px;margin-left:auto}
+.hero-visual .float{position:absolute;left:-18px;bottom:28px;background:#fff;border-radius:16px;padding:14px 18px;box-shadow:var(--shadow);display:flex;align-items:center;gap:12px}
+.hero-visual .float .n{font-family:'Jost';font-weight:600;font-size:22px;color:var(--olive);line-height:1}
+.hero-visual .float small{color:var(--muted);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase}
+@media(max-width:920px){.hero-grid{grid-template-columns:1fr;gap:42px}.hero-visual .ph{margin:0 auto}}
+
+/* Values strip */
+.values{background:var(--olive);color:#efe9da}
+.values-in{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;padding:22px 0}
+.value{display:flex;align-items:center;justify-content:center;gap:10px;font-family:'Jost';font-size:15px;letter-spacing:.05em}
+.value svg{width:20px;height:20px;stroke:var(--gold);flex:none}
+@media(max-width:760px){.values-in{grid-template-columns:1fr 1fr;gap:16px}}
+
+/* Trust */
+.trust{background:var(--cream-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.trust-in{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:28px 0}
+.trust-item{text-align:center}
+.trust-item .n{font-family:'Jost';font-size:27px;font-weight:500;color:var(--ink)}
+.trust-item .n .s{color:var(--gold)}
+.trust-item .l{font-size:12px;color:var(--muted-2);text-transform:uppercase;letter-spacing:.13em;margin-top:2px}
+@media(max-width:600px){.trust-in{grid-template-columns:1fr;gap:14px}}
+
+/* Head */
+.head{max-width:640px;margin-bottom:52px}
+.head.center{margin:0 auto 52px;text-align:center}
+.head h2{font-size:clamp(30px,4.4vw,48px);font-weight:500;margin-top:14px}
+.head p{margin-top:14px;color:var(--muted);font-size:16.5px}
+
+/* Sobre */
+.about{display:grid;grid-template-columns:.92fr 1.08fr;gap:56px;align-items:center}
+.about .ph{aspect-ratio:4/4.6;border-radius:20px}
+.about-text p{color:var(--muted);font-size:16.5px;margin-top:16px}
+.about-text p strong{color:var(--ink);font-weight:600}
+.mission{margin-top:22px;background:var(--olive);color:#efe9da;border-radius:14px;padding:22px 24px}
+.mission .l{font-family:'Jost';color:var(--gold);text-transform:uppercase;letter-spacing:.18em;font-size:11px;font-weight:500}
+.mission p{color:#efe9da;margin-top:8px;font-size:15.5px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.chips span{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line-2);border-radius:999px;padding:9px 16px;font-size:13.5px;color:var(--ink);font-weight:500}
+.chips span i{width:7px;height:7px;border-radius:50%;background:var(--gold)}
+@media(max-width:920px){.about{grid-template-columns:1fr;gap:38px}.about .ph{max-width:400px;margin:0 auto}}
+
+/* Especializações */
+.spec-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.spec{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:34px 30px;text-align:center;transition:transform .2s,box-shadow .2s,border-color .2s}
+.spec:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:transparent}
+.spec .ic{width:60px;height:60px;margin:0 auto 20px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,rgba(65,77,46,.1),rgba(194,161,90,.14));border:1px solid var(--line-2)}
+.spec .ic svg{width:28px;height:28px;stroke:var(--olive)}
+.spec h3{font-size:21px;font-weight:500}
+.spec p{margin-top:8px;color:var(--muted);font-size:14.5px}
+@media(max-width:820px){.spec-grid{grid-template-columns:1fr}}
+
+/* Serviços */
+.svc-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.svc{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:30px 30px;display:flex;gap:20px;transition:transform .2s,box-shadow .2s,border-color .2s}
+.svc:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:transparent}
+.svc .ic{width:52px;height:52px;flex:none;border-radius:14px;display:grid;place-items:center;background:linear-gradient(135deg,rgba(65,77,46,.1),rgba(194,161,90,.14));border:1px solid var(--line-2)}
+.svc .ic svg{width:25px;height:25px;stroke:var(--olive)}
+.svc h3{font-size:20px;font-weight:500}
+.svc p{margin-top:8px;color:var(--muted);font-size:14.5px}
+.svc a{margin-top:14px;display:inline-flex;align-items:center;gap:7px;color:var(--gold-deep);font-weight:600;font-size:14px;font-family:'Inter'}
+.svc a svg{width:16px;height:16px;transition:transform .18s}
+.svc:hover a svg{transform:translateX(4px)}
+@media(max-width:760px){.svc-grid{grid-template-columns:1fr}.svc{flex-direction:column;gap:14px}}
+
+/* Depoimentos */
+.dep-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.dep{background:#fff;border:1px solid var(--line);border-radius:16px;padding:28px 26px;display:flex;flex-direction:column}
+.dep .stars{color:var(--gold);letter-spacing:2px;font-size:15px}
+.dep p{margin-top:14px;color:var(--ink);font-size:15px;font-style:italic;flex:1}
+.dep .who{margin-top:18px;display:flex;align-items:center;gap:12px}
+.dep .av{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,var(--olive-2),var(--olive));color:#fff;font-family:'Jost';font-weight:500;font-size:16px}
+.dep .who small{color:var(--muted-2);font-size:12px}
+@media(max-width:900px){.dep-grid{grid-template-columns:1fr}}
+
+/* Contato */
+.contact-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:start}
+.info{display:flex;gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
+.info .ic{width:46px;height:46px;flex:none;border-radius:12px;display:grid;place-items:center;background:var(--cream-2);border:1px solid var(--line-2)}
+.info .ic svg{width:21px;height:21px;stroke:var(--olive)}
+.info .t{font-family:'Jost';text-transform:uppercase;letter-spacing:.12em;font-size:11px;color:var(--muted-2)}
+.info .v{font-size:15.5px;color:var(--ink);margin-top:3px;font-weight:500}
+.info .v a:hover{color:var(--gold-deep)}
+.contact-cta{background:linear-gradient(160deg,var(--olive-2),var(--olive));border-radius:20px;padding:38px 32px;color:#fff;box-shadow:var(--shadow)}
+.contact-cta h3{font-size:27px;font-weight:500}
+.contact-cta p{opacity:.92;font-size:15px;margin:12px 0 22px}
+.contact-cta .btn-wa{background:#fff;color:var(--olive)}
+.contact-cta .btn-light{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.5);margin-top:12px}
+.contact-cta .btn-light:hover{background:rgba(255,255,255,.24);transform:translateY(-2px)}
+.socials{display:flex;gap:12px;margin-top:20px}
+.socials a{width:46px;height:46px;border-radius:50%;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.4);display:grid;place-items:center;transition:transform .18s,background .18s}
+.socials a:hover{transform:translateY(-3px);background:rgba(255,255,255,.26)}
+.socials a svg{width:21px;height:21px;fill:#fff}
+@media(max-width:920px){.contact-grid{grid-template-columns:1fr;gap:30px}}
+
+/* Footer */
+footer{background:#33372a;color:#cfd0be;padding:48px 0 58px;text-align:center}
+footer img{height:64px;width:auto;margin:0 auto;filter:brightness(1.6)}
+.foot .made{color:#a6a48f;font-size:12.5px;margin-top:14px;line-height:1.7}
+
+/* Float WA */
+.wa-float{position:fixed;right:20px;bottom:20px;z-index:60;width:60px;height:60px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 14px 30px -6px rgba(37,211,102,.55);animation:pulse 2.6s infinite}
+.wa-float svg{width:32px;height:32px;fill:#04240f}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.45)}70%{box-shadow:0 0 0 18px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+
+/* Reveal */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s cubic-bezier(.16,1,.3,1),transform .7s cubic-bezier(.16,1,.3,1)}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.wa-float{animation:none}html{scroll-behavior:auto}}
+
+/* Mobile menu */
+.mobile-menu{display:none;position:fixed;inset:80px 0 0;z-index:49;background:rgba(245,238,226,.98);backdrop-filter:blur(8px);padding:28px 24px;flex-direction:column;gap:4px}
+.mobile-menu.open{display:flex}
+.mobile-menu a{padding:15px 4px;font-family:'Jost';font-weight:500;font-size:20px;border-bottom:1px solid var(--line);color:var(--ink)}
+.mobile-menu .btn{margin-top:20px}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<header class="nav">
+  <div class="wrap nav-in">
+    <a href="#topo" class="brand"><img src="logo.png" alt="Lindsay Ribeiro - Nutricionista Clínica"></a>
+    <nav class="nav-links">
+      <a href="#sobre">Sobre</a>
+      <a href="#especializacoes">Especializações</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="#servicos" class="btn btn-ghost">Serviços</a>
+      <a href="https://api.whatsapp.com/send?phone=5535991602026&text=Ol%C3%A1%2C%20Lindsay!%20Vim%20pelo%20site%20e%20quero%20agendar%20minha%20consulta." target="_blank" rel="noopener" class="btn btn-wa">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2A10 10 0 0 0 3.5 17.2L2 22l4.9-1.5A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.18-1.14l-.3-.18-2.9.9.92-2.84-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-5.8c-.3-.15-1.8-.9-2.08-1-.28-.1-.48-.15-.68.15s-.78 1-.96 1.2c-.18.2-.35.22-.65.07-.3-.15-1.27-.47-2.42-1.5-.9-.8-1.5-1.78-1.67-2.08-.18-.3-.02-.46.13-.6.13-.14.3-.35.45-.53.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.08-.15-.68-1.63-.93-2.23-.24-.58-.5-.5-.68-.51h-.58c-.2 0-.53.07-.8.38-.28.3-1.05 1.02-1.05 2.5s1.08 2.9 1.23 3.1c.15.2 2.12 3.24 5.14 4.54.72.31 1.28.5 1.71.63.72.23 1.37.2 1.89.12.58-.09 1.8-.74 2.05-1.45.25-.7.25-1.31.18-1.44-.07-.13-.27-.2-.57-.35z"/></svg>
+        Agendar
+      </a>
+    </div>
+    <button class="burger" id="burger" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#sobre">Sobre</a><a href="#especializacoes">Especializações</a><a href="#servicos">Serviços</a><a href="#contato">Contato</a>
+  <a href="https://api.whatsapp.com/send?phone=5535991602026&text=Ol%C3%A1%2C%20Lindsay!%20Vim%20pelo%20site%20e%20quero%20agendar%20minha%20consulta." target="_blank" rel="noopener" class="btn btn-wa btn-block">Agendar consulta</a>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="topo">
+  <div class="wrap hero-grid">
+    <div class="hero-copy reveal">
+      <span class="hero-badge"><span class="stars">★★★★★</span> <b>5,0</b> · 98 avaliações no Google</span>
+      <p class="eyebrow" style="margin-top:18px">Nutricionista Clínica · Pouso Alegre</p>
+      <h1>Emagrecimento <em>consciente</em>, com acolhimento e leveza</h1>
+      <p class="sub">Há 15 anos ajudando pessoas a construírem uma relação leve e prazerosa com a alimentação. Bons hábitos para a vida toda, no seu ritmo.</p>
+      <div class="hero-actions">
+        <a href="https://api.whatsapp.com/send?phone=5535991602026&text=Ol%C3%A1%2C%20Lindsay!%20Vim%20pelo%20site%20e%20quero%20agendar%20minha%20consulta." target="_blank" rel="noopener" class="btn btn-wa">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2A10 10 0 0 0 3.5 17.2L2 22l4.9-1.5A10 10 0 1 0 12 2zm4.5 12.4c-.3-.15-1.8-.9-2.08-1-.28-.1-.48-.15-.68.15s-.78 1-.96 1.2c-.18.2-.35.22-.65.07-.3-.15-1.27-.47-2.42-1.5-.9-.8-1.5-1.78-1.67-2.08-.18-.3-.02-.46.13-.6.13-.14.3-.35.45-.53.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.08-.15-.68-1.63-.93-2.23-.24-.58-.5-.5-.68-.51h-.58c-.2 0-.53.07-.8.38-.28.3-1.05 1.02-1.05 2.5s1.08 2.9 1.23 3.1c.15.2 2.12 3.24 5.14 4.54.72.31 1.28.5 1.71.63.72.23 1.37.2 1.89.12.58-.09 1.8-.74 2.05-1.45.25-.7.25-1.31.18-1.44-.07-.13-.27-.2-.57-.35z"/></svg>
+          Agendar consulta
+        </a>
+        <a href="#especializacoes" class="btn btn-ghost">Áreas de atuação</a>
+      </div>
+    </div>
+    <div class="hero-visual reveal">
+      <div class="ph"><img src="lindsay.jpg" alt="Nutricionista Lindsay Ribeiro" style="object-position:50% 12%" onerror="this.remove()"></div>
+      <div class="float">
+        <span><span class="n">15 anos</span><br><small>de atuação clínica</small></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VALUES -->
+<div class="values">
+  <div class="wrap values-in">
+    <div class="value"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3v6l-5 8a2 2 0 0 0 2 3h12a2 2 0 0 0 2-3l-5-8V3"/><path d="M8 3h8"/></svg> Ciência</div>
+    <div class="value"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10z"/></svg> Acolhimento</div>
+    <div class="value"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 8l7-5 7 5M5 8v8l7 5 7-5V8"/></svg> Equilíbrio</div>
+    <div class="value"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="1"/></svg> Resultados reais</div>
+  </div>
+</div>
+
+<!-- TRUST -->
+<div class="trust">
+  <div class="wrap trust-in">
+    <div class="trust-item reveal"><div class="n">5,0 <span class="s">★</span></div><div class="l">98 avaliações no Google</div></div>
+    <div class="trust-item reveal"><div class="n">15 anos</div><div class="l">de experiência clínica</div></div>
+    <div class="trust-item reveal"><div class="n">Online + Presencial</div><div class="l">Pouso Alegre / MG</div></div>
+  </div>
+</div>
+
+<!-- SOBRE -->
+<section class="section" id="sobre">
+  <div class="wrap about">
+    <div class="reveal">
+      <div class="ph"><img src="lindsay.jpg" alt="Nutricionista Lindsay Ribeiro" style="object-position:50% 15%" onerror="this.remove()"></div>
+    </div>
+    <div class="about-text reveal">
+      <p class="eyebrow">Quem sou eu</p>
+      <h2 style="font-size:clamp(30px,4.2vw,44px);font-weight:500;margin-top:14px">Prazer, me chamo Lindsay</h2>
+      <p>Sou <strong>nutricionista clínica há 15 anos</strong> e apaixonada pelo que faço. Casada e mãe de duas meninas, minhas maiores inspirações. Também sou formada em <strong>Ciências Biológicas</strong>.</p>
+      <p>Tenho pós-graduação em <strong>Obesidade e Emagrecimento</strong>, <strong>Nutrição Esportiva</strong> e <strong>Nutrição Oncológica</strong>. Amo a minha profissão e tenho como missão ajudar pessoas a se sentirem melhor, por dentro e por fora.</p>
+      <div class="mission">
+        <span class="l">Minha missão</span>
+        <p>Ajudar você a construir uma relação leve e prazerosa com a alimentação, promovendo saúde, bem-estar e qualidade de vida.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ESPECIALIZAÇÕES -->
+<section class="section" id="especializacoes" style="background:var(--cream-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="head center reveal">
+      <p class="eyebrow">Áreas de especialização</p>
+      <h2>Cuidado especializado para o seu objetivo</h2>
+      <p>Pós-graduada em três áreas para te atender com profundidade e segurança.</p>
+    </div>
+    <div class="spec-grid">
+      <div class="spec reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 9 9"/><path d="M21 3l-9 9"/><path d="M15 3h6v6"/></svg></div>
+        <h3>Obesidade e Emagrecimento</h3>
+        <p>Emagrecimento consciente e sustentável, sem dietas radicais, com foco em hábitos que duram.</p>
+      </div>
+      <div class="spec reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 6.5l11 11M4 9l2-2M9 4l-2 2M20 15l-2 2M15 20l2-2M7 17l-3 3M17 7l3-3"/></svg></div>
+        <h3>Nutrição Esportiva</h3>
+        <p>Alimentação para performance, energia e composição corporal, alinhada aos seus treinos.</p>
+      </div>
+      <div class="spec reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10z"/><path d="M12 8v6M9 11h6"/></svg></div>
+        <h3>Nutrição Oncológica</h3>
+        <p>Suporte nutricional cuidadoso e humano durante o tratamento, para mais qualidade de vida.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVIÇOS -->
+<section class="section" id="servicos">
+  <div class="wrap">
+    <div class="head reveal">
+      <p class="eyebrow">Serviços</p>
+      <h2>Como funciona o acompanhamento</h2>
+      <p>Atendimento individual, online ou presencial. Escolha o que faz sentido e agende pelo WhatsApp.</p>
+    </div>
+    <div class="svc-grid">
+      <article class="svc reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div>
+        <div><h3>Consulta nutricional</h3>
+          <p>Avaliação completa da sua rotina, história e objetivos, para entender o seu ponto de partida.</p>
+          <a href="https://api.whatsapp.com/send?phone=5535991602026&text=Ol%C3%A1%2C%20Lindsay!%20Quero%20agendar%20uma%20consulta%20nutricional." target="_blank" rel="noopener">Agendar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="svc reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c-3 4-5 6-5 9a5 5 0 0 0 10 0c0-3-2-5-5-9z"/></svg></div>
+        <div><h3>Plano alimentar individualizado</h3>
+          <p>Um plano sob medida para a sua realidade, realista e prazeroso, com alimentos que você gosta.</p>
+          <a href="https://api.whatsapp.com/send?phone=5535991602026&text=Ol%C3%A1%2C%20Lindsay!%20Quero%20um%20plano%20alimentar%20individualizado." target="_blank" rel="noopener">Agendar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="svc reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9"/><path d="M3 4v5h5"/><path d="M12 7v5l3 2"/></svg></div>
+        <div><h3>Acompanhamento próximo</h3>
+          <p>Reavaliações e apoio ao longo do caminho, até você caminhar com autonomia e confiança.</p>
+          <a href="https://api.whatsapp.com/send?phone=5535991602026&text=Ol%C3%A1%2C%20Lindsay!%20Quero%20saber%20sobre%20o%20acompanhamento%20nutricional." target="_blank" rel="noopener">Agendar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="svc reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg></div>
+        <div><h3>Atendimento online e presencial</h3>
+          <p>No consultório em Pouso Alegre ou de onde você estiver, com o mesmo cuidado e proximidade.</p>
+          <a href="https://api.whatsapp.com/send?phone=5535991602026&text=Ol%C3%A1%2C%20Lindsay!%20Quero%20saber%20sobre%20o%20atendimento%20online." target="_blank" rel="noopener">Agendar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- DEPOIMENTOS -->
+<section class="section" style="background:var(--cream-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="head center reveal">
+      <p class="eyebrow">Depoimentos</p>
+      <h2>Histórias de quem foi acolhido</h2>
+      <p>5,0 de média em 98 avaliações no Google.</p>
+    </div>
+    <div class="dep-grid">
+      <div class="dep reveal">
+        <div class="stars">★★★★★</div>
+        <p>"Uma excelente profissional, atenciosa e dedicada. Explica tudo de forma certa e detalhada. Amei, super recomendo!"</p>
+        <div class="who"><span class="av">P</span><span><small>Avaliação no Google</small></span></div>
+      </div>
+      <div class="dep reveal">
+        <div class="stars">★★★★★</div>
+        <p>"A Lindsay quer realmente nos ajudar. Ela não quer apenas mais um paciente: nos acolhe e nos ensina a caminhar sozinhos. Super recomendo."</p>
+        <div class="who"><span class="av">P</span><span><small>Avaliação no Google</small></span></div>
+      </div>
+      <div class="dep reveal">
+        <div class="stars">★★★★★</div>
+        <p>"Uma profissional única. Competente, dedicada e com um dom raro: o de acolher. Sua escuta atenta e empatia fazem toda a diferença."</p>
+        <div class="who"><span class="av">P</span><span><small>Avaliação no Google</small></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section class="section" id="contato">
+  <div class="wrap">
+    <div class="head reveal">
+      <p class="eyebrow">Contato e localização</p>
+      <h2>Vamos começar juntos?</h2>
+    </div>
+    <div class="contact-grid">
+      <div class="reveal">
+        <div class="info">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+          <div><div class="t">Consultório</div><div class="v">R. Mario Eduardo Sera Lima, 75A - Cruzeiro<br>Pouso Alegre / MG · 37550-000</div></div>
+        </div>
+        <div class="info">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></div>
+          <div><div class="t">WhatsApp</div><div class="v"><a href="https://api.whatsapp.com/send?phone=5535991602026" target="_blank" rel="noopener">(35) 99160-2026</a></div></div>
+        </div>
+        <div class="info">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></div>
+          <div><div class="t">Instagram</div><div class="v"><a href="https://www.instagram.com/nutri_lindsay/" target="_blank" rel="noopener">@nutri_lindsay</a></div></div>
+        </div>
+        <div class="info">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18M8 4v3"/></svg></div>
+          <div><div class="t">Agendamento</div><div class="v">Atendimento com hora marcada, pelo WhatsApp</div></div>
+        </div>
+      </div>
+      <div class="contact-cta reveal">
+        <h3>Agende sua consulta</h3>
+        <p>Me chame no WhatsApp, conte o seu objetivo e eu te explico como podemos começar. Sem compromisso.</p>
+        <a href="https://api.whatsapp.com/send?phone=5535991602026&text=Ol%C3%A1%2C%20Lindsay!%20Vim%20pelo%20site%20e%20quero%20agendar%20minha%20consulta." target="_blank" rel="noopener" class="btn btn-wa btn-block">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2A10 10 0 0 0 3.5 17.2L2 22l4.9-1.5A10 10 0 1 0 12 2zm4.5 12.4c-.3-.15-1.8-.9-2.08-1-.28-.1-.48-.15-.68.15s-.78 1-.96 1.2c-.18.2-.35.22-.65.07-.3-.15-1.27-.47-2.42-1.5-.9-.8-1.5-1.78-1.67-2.08-.18-.3-.02-.46.13-.6.13-.14.3-.35.45-.53.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.08-.15-.68-1.63-.93-2.23-.24-.58-.5-.5-.68-.51h-.58c-.2 0-.53.07-.8.38-.28.3-1.05 1.02-1.05 2.5s1.08 2.9 1.23 3.1c.15.2 2.12 3.24 5.14 4.54.72.31 1.28.5 1.71.63.72.23 1.37.2 1.89.12.58-.09 1.8-.74 2.05-1.45.25-.7.25-1.31.18-1.44-.07-.13-.27-.2-.57-.35z"/></svg>
+          Agendar pelo WhatsApp
+        </a>
+        <a href="https://www.google.com/maps/place/Nutricionista+Lindsay+Ribeiro/@-22.2517179,-45.9324996,17z" target="_blank" rel="noopener" class="btn btn-light btn-block">Ver no mapa</a>
+        <div class="socials">
+          <a href="https://www.instagram.com/nutri_lindsay/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s0 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58 0-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.7 3.7 0 0 1-1.38-.9 3.7 3.7 0 0 1-.9-1.38c-.16-.42-.36-1.06-.41-2.23C2.21 15.58 2.2 15.2 2.2 12s0-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.42 2.21 8.8 2.2 12 2.2zm0 3.06A6.74 6.74 0 1 0 12 18.8a6.74 6.74 0 0 0 0-13.48zm0 11.12A4.38 4.38 0 1 1 12 7.6a4.38 4.38 0 0 1 0 8.78zM18.3 5a1.15 1.15 0 1 1-2.3 0 1.15 1.15 0 0 1 2.3 0z"/></svg></a>
+          <a href="https://www.google.com/maps/place/Nutricionista+Lindsay+Ribeiro" target="_blank" rel="noopener" aria-label="Google"><svg viewBox="0 0 24 24"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 0 1-2.2 3.32v2.77h3.57c2.08-1.92 3.27-4.74 3.27-8.1z"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84A11 11 0 0 0 12 23z"/><path d="M5.84 14.1a6.6 6.6 0 0 1 0-4.2V7.06H2.18a11 11 0 0 0 0 9.88l3.66-2.84z"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84C6.71 7.31 9.14 5.38 12 5.38z"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <img src="logo.png" alt="Lindsay Ribeiro - Nutricionista Clínica">
+    <p class="made">Nutricionista Clínica · 15 anos de experiência · Pouso Alegre / MG<br>R. Mario Eduardo Sera Lima, 75A - Cruzeiro · Online e presencial</p>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://api.whatsapp.com/send?phone=5535991602026&text=Ol%C3%A1%2C%20Lindsay!%20Vim%20pelo%20site%20e%20quero%20agendar%20minha%20consulta." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12 2A10 10 0 0 0 3.5 17.2L2 22l4.9-1.5A10 10 0 1 0 12 2zm4.5 12.4c-.3-.15-1.8-.9-2.08-1-.28-.1-.48-.15-.68.15s-.78 1-.96 1.2c-.18.2-.35.22-.65.07-.3-.15-1.27-.47-2.42-1.5-.9-.8-1.5-1.78-1.67-2.08-.18-.3-.02-.46.13-.6.13-.14.3-.35.45-.53.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.08-.15-.68-1.63-.93-2.23-.24-.58-.5-.5-.68-.51h-.58c-.2 0-.53.07-.8.38-.28.3-1.05 1.02-1.05 2.5s1.08 2.9 1.23 3.1c.15.2 2.12 3.24 5.14 4.54.72.31 1.28.5 1.71.63.72.23 1.37.2 1.89.12.58-.09 1.8-.74 2.05-1.45.25-.7.25-1.31.18-1.44-.07-.13-.27-.2-.57-.35z"/></svg>
+</a>
+
+<script>
+const burger=document.getElementById('burger'),mm=document.getElementById('mobileMenu');
+burger.addEventListener('click',()=>mm.classList.toggle('open'));
+mm.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>mm.classList.remove('open')));
+const io=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.13});
+document.querySelectorAll('.reveal').forEach((el,i)=>{el.style.transitionDelay=(i%3)*70+'ms';io.observe(el);});
+</script>
+</body>
+</html>
